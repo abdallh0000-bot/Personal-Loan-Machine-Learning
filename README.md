@@ -80,3 +80,26 @@ Create a public GitHub repository, add the second team member as a collaborator,
 
 ## Academic integrity
 Both team members should review and understand every code cell, result, and report section before submission. Update the team details and contribution table to reflect the actual work completed by each member. Cite the course material, dataset, paper, libraries, and AI assistance as required by the assignment.
+## Team Information
+
+This project was completed individually by:
+
+| Student Name | Student ID |
+|---|---|
+| Abdullah Darawish | 22211577 |
+
+## Individual Contributions
+
+Since this is an individual project, all project tasks and responsibilities were completed by the student.
+
+The contributions include:
+
+1. Defining the project problem and objectives.
+2. Selecting and exploring the original Personal Loan Modeling dataset.
+3. Performing data preprocessing and data quality checks.
+4. Implementing Logistic Regression and Neural Network models.
+5. Applying K-Means clustering.
+6. Evaluating the models and comparing their results.
+7. Preparing visualizations, documenting the results, and writing the project report.
+
+All project files, code, and documentation are maintained in this repository.

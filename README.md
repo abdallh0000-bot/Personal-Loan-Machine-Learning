@@ -103,3 +103,54 @@ The contributions include:
 7. Preparing visualizations, documenting the results, and writing the project report.
 
 All project files, code, and documentation are maintained in this repository.
+
+
+ ## Model Evaluation Results
+
+The two classification models were evaluated using the same 1,000 test records. Accuracy, Precision, Recall, F1-score, and AUC were used to compare their performance.
+
+### Evaluation Metrics
+
+- **Accuracy:** Measures the proportion of all predictions that were correct.
+- **Precision:** Measures how many customers predicted as accepting the loan actually accepted it.
+- **Recall:** Measures how many actual accepting customers were correctly identified.
+- **F1-score:** Combines Precision and Recall into one measure.
+- **AUC:** Measures how well the model distinguishes between accepted and declined customers across different decision thresholds.
+
+### Test Results
+
+| Model | Accuracy | Precision | Recall | F1-score | AUC |
+|---|---:|---:|---:|---:|---:|
+| Majority Baseline | 0.904 | 0.000 | 0.000 | 0.000 | 0.500 |
+| Logistic Regression | 0.950 | 0.811 | 0.625 | 0.706 | 0.964 |
+| Neural Network | 0.980 | 0.975 | 0.812 | 0.886 | 0.987 |
+
+### Confusion Matrix Results
+
+| Model | TP | FP | FN | TN |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 60 | 14 | 36 | 890 |
+| Neural Network | 78 | 2 | 18 | 902 |
+
+### Results Interpretation
+
+The Neural Network achieved better results than Logistic Regression across all five evaluation metrics.
+
+The Neural Network achieved 98.0% accuracy, compared with 95.0% for Logistic Regression. It also achieved higher precision (0.975), recall (0.812), F1-score (0.886), and AUC (0.987).
+
+The Neural Network correctly identified 78 of the 96 customers who accepted the loan and produced only 2 false positives. In comparison, Logistic Regression identified 60 accepted customers and produced 14 false positives.
+
+The majority baseline achieved 90.4% accuracy but failed to identify any customers who accepted the offer. This demonstrates why accuracy alone is not sufficient when the dataset is imbalanced.
+
+### Cross-Validation Results
+
+Five-fold cross-validation was used to select the model settings based on the mean validation F1-score.
+
+- Logistic Regression: 0.6727
+- Neural Network: 0.8393
+
+The Neural Network achieved a higher mean validation F1-score, which is consistent with its better performance on the test set.
+
+### Conclusion
+
+Based on the test results, the Neural Network performed better than Logistic Regression in identifying customers who accepted the personal loan offer. However, these results apply to the selected dataset and test split and do not guarantee the same performance on future marketing campaigns.
